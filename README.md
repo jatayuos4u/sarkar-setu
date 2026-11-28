@@ -10,9 +10,15 @@ Sarkar Setu is a desktop directory for finding Indian government and public serv
 
 [Release notes and source archives](https://github.com/jatayuos4u/sarkar-setu/releases/tag/v1.0.0) · [SHA-256 checksum](https://github.com/jatayuos4u/sarkar-setu/releases/download/v1.0.0/SHA256SUMS)
 
-## Screenshot
+## Screenshots
 
-![Sarkar Setu showing the search bar, language selector, and government service cards on JatayuOS](docs/sarkar-setu-screenshot.png)
+**Directory overview**
+
+![Sarkar Setu directory overview on JatayuOS, showing search, categories, and the government directory banner](docs/sarkar-setu-screenshot.png)
+
+**Service cards**
+
+![Sarkar Setu service cards for Aadhaar, PAN, and Passport Seva](docs/sarkar-setu-service-cards.png)
 
 ## Install and open
 
