@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+case "$1" in
+    remove|abort-install|purge)
+        dpkg-divert --package sarkar-setu --remove --rename \
+            /usr/share/applications/org.jatayu.sarkar-setu.desktop
+        ;;
+esac

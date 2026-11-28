@@ -1,0 +1,7 @@
+sarkar-setu (1.0.0-1) unstable; urgency=medium
+
+  * Publish the first stable release based on the tested Alpha 9 build.
+  * Include the offline directory, multilingual search and support dialogs,
+    and restricted WebEngine browser handoff.
+
+ -- JatayuOS <support@jatayuos.in>  Sat, 28 Nov 2026 12:06:55 +0000

@@ -1,0 +1,10 @@
+Sarkar Setu incorporates the directory and icon from JatayuOS:
+https://github.com/jatayuos4u/jatayuos/tree/698cbb71775af52d33f4f682fd4bcd0a50361f75
+
+The directory and launcher code are Copyright (C) 2026 Anup Yadav
+and are distributed under GPL-3.0-or-later. The GPL version 3 text
+is available on Debian systems at /usr/share/common-licenses/GPL-3.
+
+The unmodified Sarkar Setu application icon is retained with attribution
+to the JatayuOS Project. See UPSTREAM-ARTWORK-NOTICE.md for the upstream
+artwork license scope and branding exclusions.

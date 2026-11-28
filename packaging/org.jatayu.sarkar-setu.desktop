@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Sarkar Setu
+Exec=sarkar-setu
+Icon=org.jatayu.sarkar-setu
+Terminal=false
+Categories=X-Jatayu-Tools;Network;

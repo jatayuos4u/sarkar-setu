@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+case "$1" in
+    install|upgrade)
+        dpkg-divert --package sarkar-setu --add --rename \
+            /usr/share/applications/org.jatayu.sarkar-setu.desktop
+        ;;
+esac
