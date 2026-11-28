@@ -1,28 +1,53 @@
 # Sarkar Setu
 
-Sarkar Setu packages the original JatayuOS Sarkar Setu interface and
-122-entry directory with its own launcher for Debian 13 and KDE Plasma 6.
-It uses the HTML and icon from JatayuOS commit
-`698cbb71775af52d33f4f682fd4bcd0a50361f75`. The original link catalogue
-and its historical verification labels are retained for visual comparison.
+Sarkar Setu is a desktop directory for finding Indian government and public services. Browse or search **122 links** to central, state, and union territory portals in **English and 22 Indian languages**. The directory and search work offline. When you select a service card, its website opens in your default browser and requires an internet connection.
 
-Download the Debian package and SHA-256 checksum from [GitHub Releases](https://github.com/jatayuos4u/sarkar-setu/releases/latest). Open the package in Discover to install it.
+**Current release: 1.0.0** · JatayuOS and Debian 13 (Trixie) with KDE Plasma 6
 
-Build with `./build.sh` on Debian. The package starts from the Sarkar Setu
-application menu entry and opens web destinations in the default browser.
-On an existing JatayuOS installation, the package diverts the original
-desktop entry while installed and restores it on removal.
+## Download
 
-The language selector covers English and the 22 Indian languages from
-Jatayu Kavach 0.3.5-1. The interface, service cards, User Guide, About,
-Disclaimer, and Licence and Artwork Credits summary have offline
-translations. The full licence and artwork notice are reproduced in
-their original wording. Service addresses are preserved. Search accepts
-translated service titles and descriptions, alongside the original
-service names, descriptions, and addresses.
+**[Download Sarkar Setu 1.0.0 for Debian (.deb)](https://github.com/jatayuos4u/sarkar-setu/releases/download/v1.0.0/sarkar-setu_1.0.0-1_all.deb)**
 
-New translations were generated with AI4Bharat's IndicTrans2 model
-([converted model](https://huggingface.co/adalat-ai/ct2-rotary-indictrans2-en-indic-dist-200M),
-[research paper](https://aclanthology.org/2025.naacl-long.366/)).
-The package includes the resulting text. Translation quality still
-needs fluent-speaker review.
+[Release notes and source archives](https://github.com/jatayuos4u/sarkar-setu/releases/tag/v1.0.0) · [SHA-256 checksum](https://github.com/jatayuos4u/sarkar-setu/releases/download/v1.0.0/SHA256SUMS)
+
+## Install and open
+
+1. Download `sarkar-setu_1.0.0-1_all.deb` using the link above.
+2. Open **Downloads** in Dolphin and double-click the package. If another app opens it, right-click the file and choose **Open With → Discover** where local package installation is available.
+3. Click **Install** and approve the system authentication prompt if asked.
+4. Open the application launcher, search for **Sarkar Setu**, and launch it.
+
+If Discover cannot install local Debian packages on your system, open a terminal in the folder containing the download and run:
+
+```sh
+sudo apt install ./sarkar-setu_1.0.0-1_all.deb
+```
+
+On JatayuOS systems that already include Sarkar Setu, the standalone package uses the existing application menu entry. Removing the standalone package restores the original entry.
+
+## Find a service
+
+- **Search** by service name, a word in its description, a category, or part of a website address. Press **Enter** or click the search icon. For example, try **Passport**, **पासपोर्ट**, or **passportindia.gov.in**.
+- **Browse categories** such as Identity, Finance, Education, Health, Employment, Welfare, and States/UTs. Choose **All** to see the complete directory.
+- **Open a card** after reading its description and destination address. Use the browser for sign-ins, applications, payments, and document uploads.
+- **Change language** using the selector beside Help. Sarkar Setu remembers the choice on this device. Press **F1** for the User Guide, or open the **Help** menu for About, Disclaimer, and Licence and Artwork Credits.
+
+## Supported languages
+
+English, Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri (Meitei), Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, and Urdu.
+
+The interface, service cards, and support dialogs include offline translations. Some text was generated using AI4Bharat’s IndicTrans2 and awaits fluent-speaker review. The GPL text and artwork notice retain their original wording. [IndicTrans2 research](https://aclanthology.org/2025.naacl-long.366/)
+
+## About the directory
+
+Sarkar Setu is maintained by the independent JatayuOS project. Service providers run their own portals and determine eligibility, fees, and availability. Check the destination address in your browser before entering personal information. The app saves your language preference locally and uses its embedded viewer to display the bundled directory.
+
+## Build from source
+
+On Debian, run `./build.sh` from the repository root. The script builds the Debian package in the current directory. The installed app uses Python 3 and PySide6 with Qt 6 Widgets and Qt WebEngine.
+
+## Licence and credits
+
+Created by **Anup Kumar Yadav** for JatayuOS. The software is licensed under **GPL-3.0-or-later**. See the [GPL licence text](LICENSE), [package copyright](packaging/copyright), and [upstream artwork notice](UPSTREAM-ARTWORK-NOTICE.md).
+
+[Visit the JatayuOS website](https://jatayuos.in/)
