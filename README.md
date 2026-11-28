@@ -18,7 +18,7 @@ Sarkar Setu is a desktop directory for finding Indian government and public serv
 
 **Service cards**
 
-![Sarkar Setu service cards for Aadhaar, PAN, and Passport Seva](docs/sarkar-setu-service-cards.png)
+![Sarkar Setu service cards for iGOD, National Portal, MyScheme, Aadhaar, and PAN](docs/sarkar-setu-service-cards.png)
 
 ## Install and open
 
