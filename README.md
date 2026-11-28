@@ -10,6 +10,10 @@ Sarkar Setu is a desktop directory for finding Indian government and public serv
 
 [Release notes and source archives](https://github.com/jatayuos4u/sarkar-setu/releases/tag/v1.0.0) · [SHA-256 checksum](https://github.com/jatayuos4u/sarkar-setu/releases/download/v1.0.0/SHA256SUMS)
 
+## Screenshot
+
+![Sarkar Setu showing the search bar, language selector, and government service cards on JatayuOS](docs/sarkar-setu-screenshot.png)
+
 ## Install and open
 
 1. Download `sarkar-setu_1.0.0-1_all.deb` using the link above.
